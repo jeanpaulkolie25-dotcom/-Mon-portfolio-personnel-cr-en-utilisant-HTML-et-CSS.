@@ -1,0 +1,113 @@
+/* Général */
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #333;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    min-height: 100vh;
+}
+
+/* Header */
+header {
+    padding: 60px 20px;
+    background-color: #fff;
+    width: 100%;
+    max-width: 800px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    border-radius: 10px;
+    margin-top: 40px;
+}
+
+header h1 {
+    font-size: 3em;
+    color: #4CAF50;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 1.2em;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+/* Bouton CTA (Call to Action) */
+.cta-button {
+    background-color: #4CAF50;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.cta-button:hover {
+    background-color: #45a049;
+}
+
+/* Section Portfolio */
+.portfolio {
+    width: 100%;
+    max-width: 800px;
+    padding: 40px 20px;
+    margin-top: 40px;
+}
+
+.portfolio h2 {
+    font-size: 2.5em;
+    color: #333;
+    margin-bottom: 30px;
+}
+
+.project-card {
+    background-color: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.project-card h3 {
+    color: #4CAF50;
+    font-size: 1.5em;
+    margin-top: 0;
+}
+
+.project-card p {
+    color: #666;
+    line-height: 1.6;
+}
+
+/* Footer */
+footer {
+    padding: 20px;
+    margin-top: auto;
+    width: 100%;
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+}
+
+/* Section des icônes de réseaux sociaux */
+.social-icons {
+    margin-bottom: 10px;
+}
+
+.social-icons a {
+    color: white;
+    font-size: 28px;
+    margin: 0 15px;
+    transition: transform 0.3s ease;
+    text-decoration: none;
+}
+
+.social-icons a:hover {
+    color: #4CAF50;
+    transform: scale(1.2);
+}
